@@ -14,7 +14,7 @@ body {
 
 /* Navigation */
 nav {
-    background-color: #002855; /* HCDC Colors - adjust if needed */
+    background-color: #002855; /* HCDC Colors */
     color: white;
     display: flex;
     justify-content: space-between;
@@ -52,6 +52,29 @@ nav {
     color: white;
     text-align: center;
     padding: 100px 20px;
+}
+
+/* --- NEW PROFILE PICTURE LAYOUT --- */
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px; /* Space between picture and text */
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.profile-pic {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%; /* Makes it a perfect circle */
+    object-fit: cover; /* Prevents the image from stretching */
+    border: 5px solid #fca311; /* Adds a nice gold/orange border */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* Adds a slight shadow */
+}
+
+.hero-text {
+    text-align: left; /* Aligns text to the left of the picture */
 }
 
 .hero h1 {
@@ -189,6 +212,18 @@ footer {
     .nav-links {
         display: none; /* In a real scenario, add a hamburger menu */
     }
+    
+    /* Stacks the profile picture on top of the text for mobile */
+    .hero-content {
+        flex-direction: column; 
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .hero-text {
+        text-align: center;
+    }
+
     .hero h1 {
         font-size: 2rem;
     }
